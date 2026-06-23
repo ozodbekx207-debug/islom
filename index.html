@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="syle.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+
+<body>
+    <div class="container">
+        <div class="formbox">
+            <h1 id="title">Sign Up</h1>
+            <form>
+                <div class="input-group">
+                    <div class="input-field" id="nameField">
+                        <i class='bx bxs-user' style='color:#858181'></i>
+                        <input type="text" placeholder="Name">
+                    </div>
+
+                    <div class="input-group">
+                        <div class="input-field">
+                            <i class='bx bxs-envelope' style='color:#838080'></i>
+                            <input type="email" placeholder="email">
+                        </div>
+
+                        <div class="input-group">
+                            <div class="input-field">
+                                <i class='bx bxs-lock-alt' style='color:#858181'></i>
+                                <input type="password" placeholder="password">
+                            </div>
+                            <p>Lost password <a href="#">Click Here!</a></p>
+                        </div>
+                        <div class="btnfield">
+                            <button type="button" id="signupBtn">Sign up</button>
+                            <button type="button" id="signinBtn" class="disable">Sign in</button>
+                        </div>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        let signupBtn = document.getElementById("signupBtn");
+        let signinBtn = document.getElementById("signinBtn");
+        let nameField = document.getElementById("nameField");
+        let title = document.getElementById("title");
+        signinBtn.onclick = function () {
+            nameField.style.maxHeight = "0";
+            title.innerHTMLm = "Sign In"
+            signupBtn.classList.add("disable");
+            signinBtn.classList.remove("disable");
+        }
+         signupBtn.onclick = function () {
+            nameField.style.maxHeight = "60px";
+            title.innerHTMLm = "Sign Up"
+            signupBtn.classList.remove("disable");
+            signinBtn.classList.add("disable");
+        }
+    </script>
+</body>
+
+</html>
